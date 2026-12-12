@@ -41,6 +41,8 @@
     "node": "24.x"
   },
   "overrides": {
-    "minimatch": "11.0.1"
+    "minimatch": "11.0.12",
+    "cross-spawn": "7.1.2",
+    "ws": "8.23.2"
   }
 }
