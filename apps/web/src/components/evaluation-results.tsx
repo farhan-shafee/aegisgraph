@@ -197,7 +197,12 @@ export function EvaluationResults({
                 Showing {cases.length} of {run.total} executed cases
               </span>
             </div>
-            <div className="table-scroll">
+            <div
+              className="table-scroll"
+              role="region"
+              aria-label="Evaluation cases"
+              tabIndex={0}
+            >
               <table>
                 <thead>
                   <tr>

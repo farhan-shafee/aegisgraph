@@ -11,7 +11,12 @@ export function IncidentTable({ items }: { items: Incident[] }) {
       </Empty>
     );
   return (
-    <div className="table-scroll">
+    <div
+      className="table-scroll"
+      role="region"
+      aria-label="Incidents"
+      tabIndex={0}
+    >
       <table>
         <thead>
           <tr>
@@ -63,7 +68,12 @@ export function AlertTable({
       </Empty>
     );
   return (
-    <div className="table-scroll">
+    <div
+      className="table-scroll"
+      role="region"
+      aria-label="Detection signals"
+      tabIndex={0}
+    >
       <table>
         <thead>
           <tr>
@@ -116,7 +126,12 @@ export function EventTable({ items }: { items: SecurityEvent[] }) {
       </Empty>
     );
   return (
-    <div className="table-scroll">
+    <div
+      className="table-scroll"
+      role="region"
+      aria-label="Security events"
+      tabIndex={0}
+    >
       <table>
         <thead>
           <tr>

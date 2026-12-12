@@ -47,7 +47,12 @@ export default async function DetectionsPage() {
         subtitle={`${data.items.length} detection definitions · alert counts describe canonical historical alerts`}
       >
         {data.items.length ? (
-          <div className="table-scroll">
+          <div
+            className="table-scroll"
+            role="region"
+            aria-label="Detection rule library"
+            tabIndex={0}
+          >
             <table>
               <thead>
                 <tr>

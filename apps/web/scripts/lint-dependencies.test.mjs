@@ -27,10 +27,10 @@ test("the lockfile installs only the real patched minimatch package", () => {
   );
   assert.ok(matchers.length > 0);
   for (const [, entry] of matchers) {
-    assert.equal(entry.version, "11.0.1");
+    assert.equal(entry.version, "11.0.12");
     assert.equal(
       entry.resolved,
-      "https://registry.npmjs.org/minimatch/-/minimatch-11.0.1.tgz",
+      "https://registry.npmjs.org/minimatch/-/minimatch-11.0.12.tgz",
     );
     assert.ok(entry.integrity.startsWith("sha512-"));
   }

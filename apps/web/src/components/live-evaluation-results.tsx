@@ -69,7 +69,12 @@ export function LiveEvaluationResults({
           case does not establish general prompt-injection resistance.
         </p>
       </div>
-      <div className="table-scroll">
+      <div
+        className="table-scroll"
+        role="region"
+        aria-label="Live evaluation cases"
+        tabIndex={0}
+      >
         <table>
           <thead>
             <tr>
@@ -122,7 +127,12 @@ export function LiveEvaluationResults({
             All saved attempts, including availability failures before a later
             success. HTTP 429 alone does not identify quota or rate-limit cause.
           </p>
-          <div className="table-scroll">
+          <div
+            className="table-scroll"
+            role="region"
+            aria-label="Provider request history"
+            tabIndex={0}
+          >
             <table>
               <thead>
                 <tr>

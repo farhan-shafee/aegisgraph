@@ -73,6 +73,7 @@ export default async function OverviewPage() {
           data.recent_events[0] && (
             <div className="date-chip">
               <CalendarDays size={13} />
+              <span>Synthetic telemetry date</span>
               {data.recent_events[0].timestamp.slice(0, 10)}
               <span>UTC</span>
             </div>

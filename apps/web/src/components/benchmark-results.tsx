@@ -90,7 +90,12 @@ export function BenchmarkResults({ run }: { run: AnalystBenchmark }) {
             Showing {cases.length} of {run.total}
           </span>
         </div>
-        <div className="table-scroll">
+        <div
+          className="table-scroll"
+          role="region"
+          aria-label="Benchmark obligations"
+          tabIndex={0}
+        >
           <table>
             <thead>
               <tr>
