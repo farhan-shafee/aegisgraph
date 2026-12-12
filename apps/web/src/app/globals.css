@@ -639,6 +639,9 @@ main {
 .table-scroll {
   overflow-x: auto;
 }
+.table-scroll:focus-visible {
+  outline-offset: -2px;
+}
 table {
   width: 100%;
   border-collapse: collapse;
